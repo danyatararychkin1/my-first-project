@@ -9,3 +9,6 @@
 - `index.html` — разметка страницы
 - `css/style.css` — оформление
 - `js/script.js` — интерактивность
+
+## Change in feature branch
+Added a note about Git branching.

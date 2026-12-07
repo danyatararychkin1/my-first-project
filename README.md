@@ -12,3 +12,5 @@
 
 ## Change in feature branch
 Added a note about Git branching.
+
+Changes from feature/improve-page are merged into main.
